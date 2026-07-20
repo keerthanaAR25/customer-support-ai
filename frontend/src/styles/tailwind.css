@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Coexists with the existing CSS-variable design system (tokens.css/app.css/
+   chat.css) — Tailwind utilities are used only in the new enterprise
+   components below, nothing existing is migrated or removed. */

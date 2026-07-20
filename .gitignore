@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Env
+.env
+
+# DB / vector store
+backend/app.db
+backend/vectorstore/chroma_db/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store

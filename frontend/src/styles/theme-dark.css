@@ -1,0 +1,81 @@
+/*
+  Premium Dark Theme
+  Activated when <html class="dark"> is present.
+*/
+
+:root.dark {
+
+  /* Backgrounds */
+  --paper: #0F172A;
+  --paper-dim: #1E293B;
+
+  /* Text */
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+  --text-muted-inverse: #CBD5E1;
+  --text-inverse: #FFFFFF;
+
+  /* Borders */
+  --border: #334155;
+  --border-dark: #475569;
+
+  /* Cards & Inputs */
+  --card-bg: #1E293B;
+  --input-bg: #1E293B;
+
+  /* Sidebar */
+  --sidebar-bg: #020617;
+  --sidebar-hover: #1E293B;
+  --sidebar-active: #4F46E5;
+}
+
+/* ---------- Cards ---------- */
+
+:root.dark .card,
+:root.dark .composer,
+:root.dark .topbar,
+:root.dark .auth-card,
+:root.dark .bubble,
+:root.dark .typing-indicator {
+  background: var(--card-bg);
+  border-color: var(--border);
+}
+
+/* ---------- Assistant Bubble ---------- */
+
+:root.dark .msg-row.assistant .bubble {
+  background: #1E293B;
+  color: var(--text-primary);
+}
+
+/* ---------- User Bubble ---------- */
+
+:root.dark .msg-row.user .bubble {
+  background: var(--primary);
+  color: #FFFFFF;
+}
+
+/* ---------- Inputs ---------- */
+
+:root.dark input,
+:root.dark textarea,
+:root.dark select {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+/* ---------- Buttons ---------- */
+
+:root.dark .icon-btn {
+  background: var(--card-bg);
+  border-color: var(--border);
+}
+
+:root.dark .send-btn {
+  background: var(--primary);
+}
+
+:root.dark .send-btn:hover {
+  background: var(--primary-hover);
+}

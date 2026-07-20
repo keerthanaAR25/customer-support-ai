@@ -1,0 +1,145 @@
+/*
+  Premium Enterprise Design Tokens
+*/
+
+:root {
+
+  /* =========================
+     Primary Brand Colors
+     ========================= */
+
+  --primary: #4F46E5;
+  --primary-hover: #4338CA;
+
+  --secondary: #06B6D4;
+
+  /* =========================
+     Neutral Colors
+     ========================= */
+
+  --ink-950: #111827;
+  --ink-900: #1F2937;
+  --ink-800: #374151;
+  --ink-700: #4B5563;
+
+  --paper: #F8FAFC;
+  --paper-dim: #EEF2F7;
+
+  --card-bg: #FFFFFF;
+  --input-bg: #FFFFFF;
+
+  /* =========================
+     Typography Colors
+     ========================= */
+
+  --text-primary: #111827;
+  --text-inverse: #FFFFFF;
+
+  --text-muted: #6B7280;
+  --text-muted-inverse: #CBD5E1;
+
+  /* =========================
+     Status Colors
+     ========================= */
+
+  --signal-teal: #06B6D4;
+  --signal-teal-soft: #E0F7FA;
+
+  --signal-blue: #4F46E5;
+  --signal-blue-soft: #EEF2FF;
+
+  --signal-purple: #8B5CF6;
+  --signal-purple-soft: #F3E8FF;
+
+  --signal-amber: #F59E0B;
+  --signal-amber-soft: #FEF3C7;
+
+  --signal-red: #EF4444;
+  --signal-red-soft: #FEE2E2;
+
+  /* =========================
+     Borders
+     ========================= */
+
+  --border: #E2E8F0;
+  --border-dark: #334155;
+
+  /* =========================
+     Sidebar
+     ========================= */
+
+  --sidebar-bg: #111827;
+  --sidebar-hover: #1F2937;
+  --sidebar-active: #4F46E5;
+
+  /* =========================
+     Fonts
+     ========================= */
+
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* =========================
+     Radius
+     ========================= */
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* =========================
+     Shadow
+     ========================= */
+
+  --shadow-panel:
+      0 10px 30px rgba(15,23,42,.08),
+      0 2px 8px rgba(15,23,42,.05);
+}
+
+/* =========================
+   Global
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: var(--primary);
+}
+
+::selection {
+  background: var(--signal-blue-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

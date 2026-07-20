@@ -1,0 +1,9 @@
+session_id,role,content,agent,intent,sentiment_score,timestamp
+demo-session-1,user,"I paid yesterday but Premium is still locked.",,billing,-0.10,2026-07-01T09:12:00Z
+demo-session-1,assistant,"I'm sorry about the trouble! Let me check both the payment and the account sync...",billing_agent,technical_agent,,2026-07-01T09:12:04Z
+demo-session-2,user,"What's the difference between Pro and Premium?",,product,0.20,2026-07-01T10:03:00Z
+demo-session-2,assistant,"Great question! Pro includes unlimited integrations and time tracking...",product_agent,,,2026-07-01T10:03:03Z
+demo-session-3,user,"This is the third time I've had this issue, I'm extremely frustrated!",,complaint,-0.72,2026-07-01T11:45:00Z
+demo-session-3,assistant,"I completely understand your frustration, and I'm sorry this has happened again...",complaint_agent,,,2026-07-01T11:45:05Z
+demo-session-4,user,"How do I reset my password?",,technical,0.0,2026-07-01T13:20:00Z
+demo-session-4,assistant,"You can reset your password from Account Settings > Security...",technical_agent,,,2026-07-01T13:20:02Z
